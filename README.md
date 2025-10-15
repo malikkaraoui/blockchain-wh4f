@@ -46,8 +46,6 @@ You can confirm its authenticity with the following command:
 ```bash
 shasum -a 256 whitepaper-v1.0-ENG.pdf
 
-'''
-
 ---
 
 ## ⚖ ️ Licens
