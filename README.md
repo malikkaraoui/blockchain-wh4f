@@ -1,4 +1,4 @@
-# 🕊️ White Paper For Freedom (WP4F) 🕊️ ️ 
+# 🕊️ White Paper For Freedom (WP4F)
 
 **A foundational document for a free and decentralized messaging layer.**
 
@@ -40,27 +40,25 @@ The White Paper lays the groundwork for a **universal, decentralized messaging p
 
 ## 🪙 Proof of Integrity
 
-The PDF file in this repository is cryptographically verified.  
-You can confirm its authenticity with the following command:
-
-```bash
-shasum -a 256 whitepaper-v1.0-ENG.pdf
+The PDF file in this repository is cryptographically verified and anchored on the Bitcoin blockchain.  
+Its authenticity can be independently confirmed through its SHA-256 hash.
 
 ---
 
-## ⚖ ️ Licens
+## ⚖️ License
 
-This work is released under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+This work is released under a **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.  
 You are free to share and adapt it, provided you credit the author and keep it non-commercial.
 
 ---
 
 ## 🪶 Author
 
-Malik KARAOUI
-Initiator of The Open Messaging and White Paper For Freedom
+**Malik KARAOUI**  
+Initiator of *The Open Messaging* and *White Paper For Freedom*
 
 ---
 
-“Unbank the Chat.”
-Freedom through protocol. Privacy through computation.
+> “Unbank the Chat.”  
+> *Freedom through protocol. Privacy through computation.*
+
