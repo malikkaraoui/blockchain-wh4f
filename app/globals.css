@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Défilement fluide */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Empêche tout scroll horizontal */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* === MODE SOMBRE GLOBAL === */
+body {
+  background-color: #0b0d11; /* presque noir profond */
+  color: #f3f4f6;           /* Garde le texte clair */
+}
+
+/* Liens par défaut */
+a {
+  color: #10b981;          /* Vert émeraude */
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Cache preview PDF */
+@media (max-width: 767px) {
+  .pdf-preview,
+  .pdf-controls,
+  .lang-controls {
+    display: none !important;
+  }
+}
+
+
+.pdf-viewer {
+  width: 90vw;        /* presque toute la largeur sur desktop */
+  height: 90vh;       /* presque toute la hauteur sur desktop */
+  border: none;
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+.pdf-viewer {
+    width: 95vw;          /* pleine largeur */
+    height: 90vh;          /* pas de hauteur figée */
+    border: none;
+  }
+}
+
+/* Autorise le défilement vertical du PDF sur mobile */
+@media (max-width: 768px) {
+  body,
+  html {
+    overflow-y: auto;                   /* permet le scroll vertical */
+    -webkit-overflow-scrolling: touch;  /* scroll fluide sur iOS */
+  }
+  }
